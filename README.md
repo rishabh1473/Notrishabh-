@@ -1,2 +1,2 @@
-# Notrishabh-
-Welcome to the PARROT MC 
+#PARROT MC
+Welcome to the PARROT MC store
